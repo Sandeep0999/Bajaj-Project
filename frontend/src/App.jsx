@@ -33,7 +33,7 @@ const SAMPLES = {
 
 export default function App() {
   const [inputText, setInputText] = useState(JSON.stringify(SAMPLES.pdfExample.data, null, 2));
-  const [apiUrl, setApiUrl] = useState('https://bajajproject-eosin.vercel.app/');
+  const [apiUrl, setApiUrl] = useState('https://bajaj-project-ztkp.onrender.com');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [response, setResponse] = useState(null);
